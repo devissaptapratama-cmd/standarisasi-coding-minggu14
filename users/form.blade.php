@@ -66,10 +66,10 @@
                         $inputClass = 'w-full rounded-lg border-2 border-gray-300 bg-gray-50 px-3 py-2 text-sm text-gray-700 shadow-sm outline-none transition focus:border-red-500 focus:bg-white focus:ring-2 focus:ring-red-100';
                     @endphp
 
-<input type="checkbox" name="roles[]" value="admin"
-    @checked(in_array('admin', $selectedRoles, true))>
+                <input type="checkbox" name="roles[]" value="admin"
+                    @checked(in_array('admin', $selectedRoles, true))>
 
-<input id="username" name="username" value="{{ old('username', $user?->username) }}" required class="{{ $inputClass }}">
+                <input id="username" name="username" value="{{ old('username', $user?->username) }}" required class="{{ $inputClass }}">
                         class="h-4 w-4 rounded border-gray-300 text-red-600 focus:ring-red-500">
                     <span><span class="block font-semibold text-gray-800">Admin</span><span
                             class="text-xs text-gray-500">Akses manajemen dan administrasi</span></span>
